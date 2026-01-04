@@ -1,0 +1,12 @@
+package model
+
+type DataRequest struct {
+	Key   string `json:"key"`
+	Value string `json:"value"`
+}
+
+type Stats struct {
+	Requests int64 `json:"requests"`
+	Keys     int   `json:"keys"`
+	Uptime   int64 `json:"uptime_seconds"`
+}
